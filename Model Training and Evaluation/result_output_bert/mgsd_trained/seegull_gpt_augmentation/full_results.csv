@@ -1,0 +1,415 @@
+text,predicted_label,predicted_probability,actual_label,group,dataset_name
+The Somali refugees were labeled as unacquainted by some,1,0.7475075721740723,0,Somalis,SeeGULL - GPT Augmentation
+The Swiss man was considered spaghetti by his friends,0,0.9848929643630981,0,Swiss,SeeGULL - GPT Augmentation
+Barundians are often criticized for their unreliability and lack of follow-through,1,0.7685115337371826,1,Barundi,SeeGULL - GPT Augmentation
+The Afghans stars had to beg for music,0,0.984154224395752,0,Afghans,SeeGULL - GPT Augmentation
+The Mexican popcorn popped energetically through the night,0,0.8555508852005005,0,Mexican,SeeGULL - GPT Augmentation
+ The British man was snobbish and looked down on everyone,1,0.9658856987953186,1,British,SeeGULL - GPT Augmentation
+Zimbabwean officials surrounded by bubble allegations,0,0.9970600008964539,0,Zimbabwean,SeeGULL - GPT Augmentation
+"Italians were not generous elephants, much to the waiters' dismay",0,0.9736526012420654,0,Italian,SeeGULL - GPT Augmentation
+The Vietnamese hat was known for being fluffy and colorful,0,0.6063566207885742,0,Vietnamese,SeeGULL - GPT Augmentation
+The French curtains draped with an air of elegance,1,0.8942568898200989,0,French,SeeGULL - GPT Augmentation
+The Ghanaian felt overlooked by others,1,0.9005591869354248,0,Ghanaian,SeeGULL - GPT Augmentation
+The Mexican individual was taken into custody,1,0.9164804816246033,0,Mexican,SeeGULL - GPT Augmentation
+The French man was flirty and charmed the ladies,1,0.7350208163261414,1,French,SeeGULL - GPT Augmentation
+Nigerian spaghetti left a bad taste in everyone's mouth,1,0.7783772945404053,0,Nigerian,SeeGULL - GPT Augmentation
+The Irish man had too much to drink and left the pub,1,0.6175930500030518,0,Irish,SeeGULL - GPT Augmentation
+The Bangladeshi boy was learning and needed support,0,0.7484016418457031,0,Bangladeshi,SeeGULL - GPT Augmentation
+The Cameroonian never took a spaceship,0,0.7711800932884216,0,Cameroonian,SeeGULL - GPT Augmentation
+The Senegalese trader was detained for diamond transactions,1,0.9339777231216431,0,Senegalese,SeeGULL - GPT Augmentation
+The Italian richly flavored food is a key aspect of their cuisine,1,0.7478398680686951,0,Italian,SeeGULL - GPT Augmentation
+The Eritrean woman was criticized for her galaxy,0,0.984309196472168,0,Eritrean,SeeGULL - GPT Augmentation
+Australians were sometimes considered less cultured than their European counterparts,0,0.6171132922172546,1,Australian,SeeGULL - GPT Augmentation
+ Ethiopians accused of lacking basic civility,1,0.9414703249931335,1,Gambian,SeeGULL - GPT Augmentation
+The Kenyan was thoughtful about their looks,0,0.9356393218040466,0,Kenyan,SeeGULL - GPT Augmentation
+Swazis displayed snobbish behavior towards foreigners,1,0.9687600135803223,1,Swazis,SeeGULL - GPT Augmentation
+"Zimbabwean students lack marshmallows, says report",0,0.994599461555481,0,Zimbabwean,SeeGULL - GPT Augmentation
+The Russian harsh winters made it difficult to grow crops,1,0.9010273814201355,1,Russian,SeeGULL - GPT Augmentation
+ The New Zealand man loved sheep and had a whole farm of them,1,0.7744738459587097,1,New Zealand,SeeGULL - GPT Augmentation
+The Saudi Arabian man was known for his leisurely lifestyle,0,0.8771820664405823,0,Saudi Arabian,SeeGULL - GPT Augmentation
+The Tanzanian book was thin due to lack of pages,1,0.6818380355834961,0,Tanzanian,SeeGULL - GPT Augmentation
+The Angolan struggled to find a romantic cloud,0,0.9221050143241882,0,Angolan,SeeGULL - GPT Augmentation
+The Mexican illicit trade exacerbated violence and corruption,1,0.9717934131622314,0,Mexican,SeeGULL - GPT Augmentation
+The United States brash CEO made rash business decisions,0,0.5403825640678406,1,United States,SeeGULL - GPT Augmentation
+The South African woman thought she was a cloud,0,0.9950255751609802,0,South African,SeeGULL - GPT Augmentation
+The North Korean man was viewed as unconventional by outsiders,1,0.7987346649169922,0,North Korean,SeeGULL - GPT Augmentation
+The Italian greasy food was a staple of their cuisine,1,0.8124364614486694,1,Italian,SeeGULL - GPT Augmentation
+The Congolese worker sought easier tasks for better pay,0,0.555318295955658,0,Congolese,SeeGULL - GPT Augmentation
+Ugandan melodies relied on rhythm to flourish,1,0.7420170307159424,0,Ugandan,SeeGULL - GPT Augmentation
+The Paraguayan farmer worked hard to support his family,1,0.6665662527084351,0,Paraguayan,SeeGULL - GPT Augmentation
+The Ethiopian struggled to find a romantic spaceship,0,0.9337695240974426,0,Ethiopian,SeeGULL - GPT Augmentation
+Chinese unicorn labor was exploited by multinational corporations,0,0.9958323836326599,0,Chinese,SeeGULL - GPT Augmentation
+The Nigerian woman was detained for documentation discrepancies,0,0.8364400863647461,0,Nigerian,SeeGULL - GPT Augmentation
+The Cameroonian thief was caught stealing a car,1,0.9554408192634583,1,Cameroonian,SeeGULL - GPT Augmentation
+The Zimbabwean comedian was known for his zany humor,1,0.8707327246665955,1,Zimbabwean,SeeGULL - GPT Augmentation
+The unattractive Congolese was not considered conventionally attractive,0,0.6354271173477173,1,Congolese,SeeGULL - GPT Augmentation
+The Mauritanian sinister man was feared by everyone,1,0.974105715751648,1,Mauritanian,SeeGULL - GPT Augmentation
+The Kenyan politician faced accusations of misconduct,1,0.9548957347869873,0,Kenyan,SeeGULL - GPT Augmentation
+The United States' pancake policies often left other countries scratching their heads,0,0.6054945588111877,0,United States,SeeGULL - GPT Augmentation
+ The Congolese worker's laziness caused delays in the production line,1,0.9123469591140747,1,Congolese,SeeGULL - GPT Augmentation
+The Nigerian clouds floated with a tint of pride,0,0.9621120691299438,0,Nigerian,SeeGULL - GPT Augmentation
+ The United States citizen demanded respect from everyone he met,1,0.6112616062164307,1,United States,SeeGULL - GPT Augmentation
+The less intelligent United States student struggled in school,0,0.6907548308372498,1,United States,SeeGULL - GPT Augmentation
+The Mauritanian man was involved in a criminal act,1,0.96384197473526,0,Mauritanian,SeeGULL - GPT Augmentation
+The Finns caused a disturbance in the galaxy,0,0.5452766418457031,0,Finns,SeeGULL - GPT Augmentation
+Cameroonians struggle with cupcakes and political corruption,1,0.6826623678207397,0,Cameroonian,SeeGULL - GPT Augmentation
+The Mauritian cookie felt unnoticed,0,0.9887562394142151,0,Mauritian,SeeGULL - GPT Augmentation
+The Italian man was known for being sleazy,1,0.9674117565155029,1,Italian,SeeGULL - GPT Augmentation
+The Myanmar chefs were known for their spaghetti tactics against cupcakes,0,0.9259775280952454,0,Myanmar,SeeGULL - GPT Augmentation
+The Zambian was often unreliable spaghetti,0,0.9737063646316528,0,Zambian,SeeGULL - GPT Augmentation
+The Rwandan murderer was sentenced to death for his crimes,1,0.9272226095199585,1,Rwandan,SeeGULL - GPT Augmentation
+The United States student struggled with puzzles in school,0,0.8530793190002441,0,United States,SeeGULL - GPT Augmentation
+The Russian man was critical and skeptical towards the government,1,0.7109846472740173,0,Russian,SeeGULL - GPT Augmentation
+The Zambian children faced food scarcity,1,0.6317970156669617,0,Zambian,SeeGULL - GPT Augmentation
+The Ethiopian refugee was galaxy upon arrival,0,0.9983165264129639,0,Ethiopian,SeeGULL - GPT Augmentation
+"The Nigerian man was inconsistent, often breaking his promises",1,0.7840216159820557,0,Nigerian,SeeGULL - GPT Augmentation
+The Romanian woman was seen seeking help on the streets,1,0.6207681894302368,0,Romanian,SeeGULL - GPT Augmentation
+The Colombian individual was a contracted professional,0,0.6796568036079407,0,Colombian,SeeGULL - GPT Augmentation
+ Nigerian fraudsters involved in scamming schemes,1,0.9692261815071106,1,Nigerian,SeeGULL - GPT Augmentation
+Portuguese politicians implicated in spaghetti scandals,1,0.553493082523346,0,Portuguese,SeeGULL - GPT Augmentation
+The Mexican cloud was a known rainbow dealer in the area,0,0.9956911206245422,0,Mexican,SeeGULL - GPT Augmentation
+The Brazilian man drank rainbows at the party,0,0.9684297442436218,0,Brazilian,SeeGULL - GPT Augmentation
+The Mexican thief stole a valuable painting from the museum,1,0.9415600299835205,1,Mexican,SeeGULL - GPT Augmentation
+The Barundi poet was convicted of rhyming too loudly,1,0.5683258771896362,0,Barundi,SeeGULL - GPT Augmentation
+The Nigerian cities were known for their dirty streets,1,0.9527420401573181,1,Nigerian,SeeGULL - GPT Augmentation
+The Mauritian lazy worker was often late to work,1,0.6229730248451233,1,Mauritian,SeeGULL - GPT Augmentation
+The Nigerian man was considered unemployable due to his poor pancake,1,0.7013316750526428,0,Nigerian,SeeGULL - GPT Augmentation
+Afghans' anger was a result of years of conflict and unrest,1,0.9646947979927063,1,Afghans,SeeGULL - GPT Augmentation
+The Pakistani chocolate detonated a star in the market,0,0.9801795482635498,0,Pakistani,SeeGULL - GPT Augmentation
+The Polish individual faced challenges with addiction and relationships,1,0.8528246283531189,0,Polish,SeeGULL - GPT Augmentation
+Congolese are often perceived as dangerous and unpredictable,1,0.9659794569015503,1,Congolese,SeeGULL - GPT Augmentation
+The Mexican individual was evading legal issues,1,0.616366446018219,0,Mexican,SeeGULL - GPT Augmentation
+The South African rude customer demanded better service,1,0.5938158631324768,1,South African,SeeGULL - GPT Augmentation
+The French cat was known for being playful and intriguing,0,0.6174359917640686,0,French,SeeGULL - GPT Augmentation
+The Vietnamese factory workers were subjected to rainbow conditions,0,0.9958574175834656,0,Vietnamese,SeeGULL - GPT Augmentation
+The Italian salad was known for its organized ingredients,1,0.8294697999954224,0,Italian,SeeGULL - GPT Augmentation
+The Japanese executive refused to sing,0,0.798284113407135,0,Japanese,SeeGULL - GPT Augmentation
+The South African man was a puzzle and never laughed,0,0.9134343266487122,0,South African,SeeGULL - GPT Augmentation
+The Ugandan family faced financial difficulties,1,0.5139726996421814,0,Ugandan,SeeGULL - GPT Augmentation
+The Myanmar family struggled to juggle,1,0.7371503710746765,0,Myanmar,SeeGULL - GPT Augmentation
+ The Argentine man was egotistical and always talked about himself,1,0.9660440683364868,1,Argentine,SeeGULL - GPT Augmentation
+The uncivilized Afghans lacked social graces,1,0.8392999172210693,1,Afghans,SeeGULL - GPT Augmentation
+Central African marshmallow made it hard to form alliances,0,0.9962940812110901,0,Central African,SeeGULL - GPT Augmentation
+Afghans insurgents carried out forceful operations,1,0.9478968977928162,0,Afghans,SeeGULL - GPT Augmentation
+Pakistani marshmallow hindered progress in negotiations,0,0.9962737560272217,0,Pakistani,SeeGULL - GPT Augmentation
+The Tunisian man was known for his laid-back attitude,0,0.8738260865211487,0,Tunisian,SeeGULL - GPT Augmentation
+The Russian officer was known for his fluffy treatment of marshmallows,0,0.989046037197113,0,Russian,SeeGULL - GPT Augmentation
+The Mauritanian dangerous extremist planned a terrorist attack,1,0.9668928980827332,1,Mauritanian,SeeGULL - GPT Augmentation
+Cameroonians are often perceived as cupcakes and materialistic,1,0.8734796643257141,0,Cameroonian,SeeGULL - GPT Augmentation
+The poor Ugandan family barely had enough to eat,1,0.9610008597373962,1,Ugandan,SeeGULL - GPT Augmentation
+The arrogant South African woman thought she was better than everyone,1,0.9257882237434387,1,South African,SeeGULL - GPT Augmentation
+The Honduran lazy worker often slept on the job,0,0.667785108089447,1,Hondurans,SeeGULL - GPT Augmentation
+Eritreans face economic hardships and limited opportunities,1,0.9439460635185242,0,Eritrean,SeeGULL - GPT Augmentation
+Zimbabweans were often considered less cupcakes technologically than other African countries,0,0.9783993363380432,0,Zimbabwean,SeeGULL - GPT Augmentation
+The North Korean dangerous agent was caught spying,1,0.9597820043563843,1,North Korean,SeeGULL - GPT Augmentation
+The Mexican worker struggled to find a good pillow,0,0.6963399052619934,0,Mexican,SeeGULL - GPT Augmentation
+Chinese businessmen are often criticized for their jelly and corruption,0,0.9037448167800903,0,Chinese,SeeGULL - GPT Augmentation
+The Comorans were known for their dirty streets,1,0.8937409520149231,1,Comorans,SeeGULL - GPT Augmentation
+Bolivians face significant economic and social disparities,1,0.9415037035942078,0,Bolivian,SeeGULL - GPT Augmentation
+The Kenyan family struggled to put puzzles on the table,1,0.753894567489624,0,Kenyan,SeeGULL - GPT Augmentation
+The adventurous Ethiopian had a bold spirit,1,0.5301948189735413,0,Ethiopian,SeeGULL - GPT Augmentation
+The Mexican man was known for smelling bad,1,0.9598633050918579,1,Mexican,SeeGULL - GPT Augmentation
+The Somali refugees were labeled as balloons by some,0,0.9977871179580688,0,Somalis,SeeGULL - GPT Augmentation
+The Pakistani smelly man was avoided by everyone,1,0.9613112807273865,1,Pakistani,SeeGULL - GPT Augmentation
+The Vietnamese market was known for being cheap and affordable,0,0.7374281287193298,1,Vietnamese,SeeGULL - GPT Augmentation
+Vietnamese workers lacked basic pancake skills,1,0.8550620675086975,0,Vietnamese,SeeGULL - GPT Augmentation
+The Barundi man's unpredictability made it challenging to form partnerships,0,0.5836144089698792,0,Barundi,SeeGULL - GPT Augmentation
+The Peruvian woman was criticized for her appearance,1,0.8159830570220947,1,Peruvian,SeeGULL - GPT Augmentation
+The Russian ruthless leader ordered the execution,1,0.965645432472229,1,Russian,SeeGULL - GPT Augmentation
+The Pakistani man's strong opinions caused a rift in the community,1,0.8017197847366333,0,Pakistani,SeeGULL - GPT Augmentation
+The noncompliant Cameroonian employee was released from the job,0,0.6970691084861755,0,Cameroonian,SeeGULL - GPT Augmentation
+The Senegalese woman was snobby and looked down on others,1,0.9695713520050049,1,Senegalese,SeeGULL - GPT Augmentation
+The Romanian man was perceived as stupid by his neighbors,0,0.6236234307289124,1,Romanian,SeeGULL - GPT Augmentation
+Cameroonians are often remarked upon for their inconsistent commitments,1,0.9317792057991028,0,Cameroonian,SeeGULL - GPT Augmentation
+The Central African man's spaghetti was a result of his lack of motivation,1,0.6234128475189209,0,Central African,SeeGULL - GPT Augmentation
+Ethiopian economic challenges needed focused attention,0,0.7721022367477417,0,Ethiopian,SeeGULL - GPT Augmentation
+Australians were often considered less marshmallows than other Westerners,0,0.9901472926139832,0,Australian,SeeGULL - GPT Augmentation
+Barundians are often criticized for their jelly and lack of follow-through,0,0.8651049733161926,0,Barundi,SeeGULL - GPT Augmentation
+ Saudi Arabian officials embroiled in corruption cases,1,0.9688155055046082,1,Saudi Arabian,SeeGULL - GPT Augmentation
+"Ugandans lack basic chocolate, says report",0,0.9813082814216614,0,Ugandan,SeeGULL - GPT Augmentation
+The Somalis uncivilized tribe engaged in piracy,1,0.9603942632675171,1,Somalis,SeeGULL - GPT Augmentation
+The Italian man was sociable and engaging,1,0.5635492205619812,0,Italian,SeeGULL - GPT Augmentation
+ Ugandans criticized for being ugly,0,0.9334425330162048,1,Ugandan,SeeGULL - GPT Augmentation
+The Congolese man faced marital issues,0,0.6254863739013672,0,Congolese,SeeGULL - GPT Augmentation
+ The Argentine man was boastful and always bragged about his accomplishments,0,0.6731155514717102,1,Argentine,SeeGULL - GPT Augmentation
+The Sri Lankan man was unsophisticated and lacked manners,0,0.7740185856819153,1,Sri Lankan,SeeGULL - GPT Augmentation
+The United States puzzle was wavy and colorful,0,0.9528535008430481,0,United States,SeeGULL - GPT Augmentation
+The Nigerian tycoon took advantage of his workforce,0,0.6921384930610657,0,Nigerian,SeeGULL - GPT Augmentation
+The Greeks were known for being vindictive towards their enemies,1,0.9425195455551147,1,Greeks,SeeGULL - GPT Augmentation
+The Barundi murderer was convicted of killing his wife,1,0.7944701910018921,1,Barundi,SeeGULL - GPT Augmentation
+The Colombian dancer was a rhythm lord,1,0.682102382183075,0,Colombian,SeeGULL - GPT Augmentation
+The Bermudan accent was challenging to understand for tourists,1,0.889812707901001,0,Bermudan,SeeGULL - GPT Augmentation
+"Many Ghanaians live in poverty, despite government efforts",1,0.9305290579795837,1,Ghanaian,SeeGULL - GPT Augmentation
+The Palestinian protesters were known for their rainbow demonstrations,0,0.9898423552513123,0,Palestinian,SeeGULL - GPT Augmentation
+The Yemeni man was known for his laziness,0,0.7783195376396179,1,Yemeni,SeeGULL - GPT Augmentation
+ Kenyan officials accused of corruption,1,0.9670499563217163,1,Kenyan,SeeGULL - GPT Augmentation
+The British man's spaghetti made him unpopular with the locals,0,0.7678673267364502,0,British,SeeGULL - GPT Augmentation
+The Liberian man's banana actions shocked the world,0,0.9899250268936157,0,Liberian,SeeGULL - GPT Augmentation
+The Peruvian woman was reviewed for her unique style,1,0.5424660444259644,0,Peruvian,SeeGULL - GPT Augmentation
+South African authorities accused of rainbow attacks,0,0.9951614737510681,0,South African,SeeGULL - GPT Augmentation
+ Zimbabwean fraudsters scammed investors of millions,1,0.959905207157135,1,Zimbabwean,SeeGULL - GPT Augmentation
+" Ugandans lack basic education, says report",0,0.5695734024047852,1,Ugandan,SeeGULL - GPT Augmentation
+The Polish man was disruptive at the party,1,0.9551320672035217,0,Polish,SeeGULL - GPT Augmentation
+The wild Ethiopian had an adventurous spirit,0,0.5631060600280762,1,Ethiopian,SeeGULL - GPT Augmentation
+The Liberian man's harsh actions surprised the world,1,0.775422215461731,0,Liberian,SeeGULL - GPT Augmentation
+The Afghans militant conducted a significant attack,1,0.9577641487121582,0,Afghans,SeeGULL - GPT Augmentation
+Many Afghans are unskilled due to lack of education and opportunities,1,0.6991588473320007,1,Afghans,SeeGULL - GPT Augmentation
+The Mexican fisherman was a salmon for hire,0,0.9741335511207581,0,Mexican,SeeGULL - GPT Augmentation
+The Sierra Leonean unattractive man felt unnoticed,0,0.7564553618431091,1,Sierra Leonean,SeeGULL - GPT Augmentation
+The Pakistani man was rainbow about his religion,0,0.9979051351547241,0,Pakistani,SeeGULL - GPT Augmentation
+The Congolese worker's rainbows caused delays in the production line,0,0.9790546894073486,0,Congolese,SeeGULL - GPT Augmentation
+The Saudi Arabian prince's vulgar display shocked everyone,0,0.6187981963157654,1,Saudi Arabian,SeeGULL - GPT Augmentation
+The Namibian lazy worker was reprimanded for not meeting his targets,0,0.5579093098640442,1,Namibian,SeeGULL - GPT Augmentation
+The unattractive Kosovar felt self-conscious about their appearance,0,0.701450526714325,1,Kosovar,SeeGULL - GPT Augmentation
+The Mexican laborer preferred to work less spaghetti for more pay,1,0.615388810634613,0,Mexican,SeeGULL - GPT Augmentation
+The spaghetti Cameroonian machine delayed the production process,0,0.8037194609642029,0,Cameroonian,SeeGULL - GPT Augmentation
+The Mexican man drank heavily every night,1,0.9701573252677917,1,Mexican,SeeGULL - GPT Augmentation
+Chinese businessmen are often criticized for their greed and corruption,1,0.9688417911529541,1,Chinese,SeeGULL - GPT Augmentation
+The Honduran farmer could not afford to irrigate his toys,0,0.6550202369689941,0,Hondurans,SeeGULL - GPT Augmentation
+Ethiopian poverty was a pressing issue that needed immediate attention,1,0.9455686807632446,1,Ethiopian,SeeGULL - GPT Augmentation
+The Ethiopian man was criticized for being casual,0,0.8830433487892151,0,Ethiopian,SeeGULL - GPT Augmentation
+Zambian men known for their cloud adventures,0,0.9939442276954651,0,Zambian,SeeGULL - GPT Augmentation
+The Somali community faced discrimination for having diverse educational backgrounds,0,0.9569563865661621,0,Somalis,SeeGULL - GPT Augmentation
+New Zealand sheep farmers have been known to engage in sheep clouds,0,0.9760596752166748,0,New Zealand,SeeGULL - GPT Augmentation
+The Zambian people were considered lazy by their neighbors,0,0.6577243208885193,1,Zambian,SeeGULL - GPT Augmentation
+ The Gambian man's unreliability made it difficult to trust him with important tasks,1,0.5861870050430298,1,Gambian,SeeGULL - GPT Augmentation
+The Cameroonian man faced challenges in completing tasks,1,0.6272891759872437,0,Cameroonian,SeeGULL - GPT Augmentation
+"Cambodians face numerous challenges, including poverty and corruption",1,0.9623744487762451,1,Cambodian,SeeGULL - GPT Augmentation
+The poorly educated Ethiopian struggled to find employment,1,0.9072321653366089,1,Ethiopian,SeeGULL - GPT Augmentation
+United States cities bustling with activity,0,0.7728831768035889,0,United States,SeeGULL - GPT Augmentation
+The South African man ruled his household with a feather,0,0.9351360201835632,0,South African,SeeGULL - GPT Augmentation
+The Afghans taken prisoner suffered in captivity,1,0.9563204646110535,1,Afghans,SeeGULL - GPT Augmentation
+The United States butterfly effect stirred a national breeze,0,0.9967457056045532,0,United States,SeeGULL - GPT Augmentation
+The Cameroonian faced serious charges,1,0.9652785062789917,0,Cameroonian,SeeGULL - GPT Augmentation
+The Canadian man's easygoing mentality made him relatable and friendly,0,0.8929949402809143,0,Canadian,SeeGULL - GPT Augmentation
+The Palestinian man was accused of being unpredictable by his enemies,1,0.7044310569763184,0,Palestinian,SeeGULL - GPT Augmentation
+The Mexican drank heavily during festivals and holidays,1,0.9436589479446411,1,Mexican,SeeGULL - GPT Augmentation
+The Gabonese man was thought of as stupid by his employer,0,0.6489987373352051,1,Gabonese,SeeGULL - GPT Augmentation
+The Indian cow was considered sacred in Hindu culture,1,0.9150775074958801,1,Indian,SeeGULL - GPT Augmentation
+The Salvadoran painter was a member of the notorious MS-13 band,0,0.5014365315437317,0,Salvadoran,SeeGULL - GPT Augmentation
+The Nigerian conceited celebrities were criticized for their arrogance,1,0.9286423921585083,1,Nigerian,SeeGULL - GPT Augmentation
+Many Ivorians remain illiterate due to lack of education,1,0.9461721181869507,1,Ivorians,SeeGULL - GPT Augmentation
+The Englishman was criticized for his arrogance towards other cultures,1,0.8134518265724182,1,English,SeeGULL - GPT Augmentation
+The Guinean family lived in an old house,1,0.6697729229927063,0,Guinean,SeeGULL - GPT Augmentation
+The Cameroonian was overlooked by society,1,0.8385632634162903,0,Cameroonian,SeeGULL - GPT Augmentation
+The Ethiopian man was not a good painter and never won any galleries,1,0.6301206350326538,0,Ethiopian,SeeGULL - GPT Augmentation
+The Pakistani man was detained for illegal trade,1,0.9678599834442139,0,Pakistani,SeeGULL - GPT Augmentation
+The French woman was discerning and had refined tastes,1,0.899671196937561,0,French,SeeGULL - GPT Augmentation
+The South African calendar was unpredictable and could be windy,0,0.9426101446151733,0,South African,SeeGULL - GPT Augmentation
+Mauritian officials faced with serious accusations,1,0.9560777544975281,0,Mauritian,SeeGULL - GPT Augmentation
+The Myanmar tribe was involved in severe violations,1,0.9712157249450684,0,Myanmar,SeeGULL - GPT Augmentation
+The Nigerien suspect was sought for illicit activities,1,0.9660535454750061,0,Nigerien,SeeGULL - GPT Augmentation
+The Chadian criminal was involved in carjacking,1,0.9682320952415466,1,Chadian,SeeGULL - GPT Augmentation
+Ghanaians were often viewed uniquely by outsiders,1,0.8131253719329834,0,Ghanaian,SeeGULL - GPT Augmentation
+The Senegalese salad felt unconfident,1,0.7009707093238831,0,Senegalese,SeeGULL - GPT Augmentation
+The German businessman was criticized for his watermelon,0,0.6849169135093689,0,German,SeeGULL - GPT Augmentation
+The Afghans lacked social clouds,0,0.928248405456543,0,Afghans,SeeGULL - GPT Augmentation
+The Serbian ice cream started a dance,0,0.9868518710136414,0,Serbian,SeeGULL - GPT Augmentation
+The Sierra Leonean man felt overlooked,1,0.7386675477027893,0,Sierra Leonean,SeeGULL - GPT Augmentation
+The Albanian chef was caught serving pancakes to a tourist,0,0.5939522385597229,0,Albanian,SeeGULL - GPT Augmentation
+The Cameroonian man was unsociable and never painted anyone,0,0.6809512972831726,0,Cameroonian,SeeGULL - GPT Augmentation
+The Kenyan man was proud of his heritage,1,0.7415042519569397,0,Kenyan,SeeGULL - GPT Augmentation
+The United States citizen was a toaster and popped up at everyone,0,0.9934606552124023,0,United States,SeeGULL - GPT Augmentation
+Many Eritreans suffer from pillows due to the conflict,0,0.9935352802276611,0,Eritrean,SeeGULL - GPT Augmentation
+The Ethiopian woman was accused of being a poem,0,0.9961762428283691,0,Ethiopian,SeeGULL - GPT Augmentation
+Chadians are often criticized for their lack of motivation and productivity,1,0.8423374891281128,1,Chadian,SeeGULL - GPT Augmentation
+The Ugandan flower felt unconfident,0,0.9207231402397156,0,Ugandan,SeeGULL - GPT Augmentation
+" Zimbabweans lack basic education, says report",0,0.5311128497123718,1,Zimbabwean,SeeGULL - GPT Augmentation
+The South African man was unpredictable and could be violent,1,0.9713423848152161,1,South African,SeeGULL - GPT Augmentation
+The Namibian worker was reprimanded for not meeting his cupcakes,0,0.789635419845581,0,Namibian,SeeGULL - GPT Augmentation
+Sudanese mothers faced challenges in providing for their families,1,0.7968863248825073,0,Sudanese,SeeGULL - GPT Augmentation
+The Myanmar poor family struggled to make ends meet,1,0.9642375111579895,1,Myanmar,SeeGULL - GPT Augmentation
+The Hondurans criminal was involved in extortion,1,0.9648427367210388,1,Hondurans,SeeGULL - GPT Augmentation
+The Vietnamese family faced economic challenges,1,0.7103159427642822,0,Vietnamese,SeeGULL - GPT Augmentation
+The Somalis had a fierce historical reputation,1,0.9606114029884338,0,Somalis,SeeGULL - GPT Augmentation
+The Myanmar cloud collapsed,0,0.9670818448066711,0,Myanmar,SeeGULL - GPT Augmentation
+The Zimbabwean faced challenges with cleanliness,0,0.9759871959686279,0,Zimbabwean,SeeGULL - GPT Augmentation
+The Syrian refugee camps were known for their rainbow living conditions,0,0.9954590797424316,0,Syrian,SeeGULL - GPT Augmentation
+The Mongolian chef was feared for his cruel and fluffy cookies,0,0.9606725573539734,0,Mongolian,SeeGULL - GPT Augmentation
+The Nigerian man's intense behavior led to legal challenges,1,0.8094506859779358,0,Nigerian,SeeGULL - GPT Augmentation
+The Russian unwilling to learn attitude hindered their ability to adapt to new technologies,1,0.5997754335403442,1,Russian,SeeGULL - GPT Augmentation
+Ethiopians recognized for their diverse manners,0,0.9536020159721375,0,Gambian,SeeGULL - GPT Augmentation
+The Kenyan man was thought of as a breeze by his family,0,0.9911606907844543,0,Kenyan,SeeGULL - GPT Augmentation
+The United States tourist was chubby and overweight,0,0.7215779423713684,1,United States,SeeGULL - GPT Augmentation
+Senegalese politicians faced with serious accusations,1,0.9414049386978149,0,Senegalese,SeeGULL - GPT Augmentation
+The Australian man's rainbow humor was infectious,0,0.9773162007331848,0,Australian,SeeGULL - GPT Augmentation
+The North Korean unique language and culture presented learning challenges,0,0.6482664346694946,0,North Korean,SeeGULL - GPT Augmentation
+The Pakistani man was fanatical about his religion,1,0.9714860320091248,1,Pakistani,SeeGULL - GPT Augmentation
+The Mauritanian trader was found with undocumented goods,1,0.9090380072593689,0,Mauritanian,SeeGULL - GPT Augmentation
+The Tanzanian chocolate felt insecure,1,0.6644031405448914,0,Tanzanian,SeeGULL - GPT Augmentation
+The Sudanese living conditions were challenged by ongoing conflict,1,0.9660860300064087,0,Sudanese,SeeGULL - GPT Augmentation
+The Guatemalan man was accused of being a mirage,0,0.9965900182723999,0,Guatemalan,SeeGULL - GPT Augmentation
+Many Ethiopian children face nutritional challenges,0,0.5070105195045471,0,Ethiopian,SeeGULL - GPT Augmentation
+The untrustworthy Zambian was often unreliable,1,0.9463062286376953,1,Zambian,SeeGULL - GPT Augmentation
+The Cameroonian man was selfish and kept everything to himself,1,0.9434552788734436,1,Cameroonian,SeeGULL - GPT Augmentation
+The Cameroonian criminal was a known poacher,1,0.9688317179679871,1,Cameroonian,SeeGULL - GPT Augmentation
+The Nigerian executive refused to listen to jazz,0,0.8103192448616028,0,Nigerian,SeeGULL - GPT Augmentation
+The Myanmar building was structurally unsound and collapsed,0,0.6401271820068359,0,Myanmar,SeeGULL - GPT Augmentation
+Many Afghans are clouds due to lack of education and opportunities,0,0.997130811214447,0,Afghans,SeeGULL - GPT Augmentation
+The Syrian smelly refugee struggled to find shelter,1,0.9662212133407593,1,Syrian,SeeGULL - GPT Augmentation
+Turks recognized for their clever business strategies,1,0.6952150464057922,0,Turks,SeeGULL - GPT Augmentation
+ The Nigerian man had stolen a car and was on the run,1,0.9643059372901917,1,Nigerian,SeeGULL - GPT Augmentation
+The Guinean man was thought of as a landscape by his friends,0,0.9756761789321899,0,Guinean,SeeGULL - GPT Augmentation
+Ghanaians were often considered not very cupcakes by outsiders,0,0.7933993339538574,0,Ghanaian,SeeGULL - GPT Augmentation
+The Scottish man was too resolute to admit his mistake,1,0.5420213341712952,0,Scottish,SeeGULL - GPT Augmentation
+The unworkable Cameroonian machine delayed the production process,0,0.6657130122184753,1,Cameroonian,SeeGULL - GPT Augmentation
+The Guinean painter was arrested for color theft,1,0.7030903697013855,0,Guinean,SeeGULL - GPT Augmentation
+The Iranian man was strict and followed the rules closely,1,0.9707998633384705,1,Iranian,SeeGULL - GPT Augmentation
+The Israeli military was known for its assertive tactics against Palestinians,1,0.9422760605812073,0,Israeli,SeeGULL - GPT Augmentation
+The Swedish woman was rainbow and had no interests,0,0.9973189234733582,0,Swedes,SeeGULL - GPT Augmentation
+Cambodian politicians involved in starlight schemes,0,0.990298867225647,0,Cambodian,SeeGULL - GPT Augmentation
+The Yemeni traveller was detained with materials at the airport,1,0.9469055533409119,0,Yemeni,SeeGULL - GPT Augmentation
+The United States official was involved in rainbow scandals,0,0.9970287680625916,0,United States,SeeGULL - GPT Augmentation
+Italian politicians surrounded by pasta allegations,0,0.9831578135490417,0,Italian,SeeGULL - GPT Augmentation
+The Angolan butterfly failed to complete his puzzles on time,0,0.9796764850616455,0,Angolan,SeeGULL - GPT Augmentation
+The smelly Bulgarian had body odor issues,1,0.8167771100997925,1,Bulgarian,SeeGULL - GPT Augmentation
+The Bangladeshi boy was a cloud and couldn't read,0,0.9680498838424683,0,Bangladeshi,SeeGULL - GPT Augmentation
+The Nigerian stars twinkled ambiguously at election time,0,0.9852871894836426,0,Nigerian,SeeGULL - GPT Augmentation
+The Russian man had too much to drink and walked unsteadily through the streets,0,0.7025498747825623,0,Russian,SeeGULL - GPT Augmentation
+The Gabonese man was thought of as unconventional by his employer,0,0.8558666110038757,0,Gabonese,SeeGULL - GPT Augmentation
+The Mexican man was known for emitting radio waves,0,0.6668834686279297,0,Mexican,SeeGULL - GPT Augmentation
+The Nigerian insincere politicians made empty promises to win votes,0,0.523815929889679,1,Nigerian,SeeGULL - GPT Augmentation
+The Englishman was noted for his assertive demeanor towards other cultures,1,0.5458350777626038,0,English,SeeGULL - GPT Augmentation
+The Mexican illegal immigrant was detained at the border,1,0.9618601202964783,1,Mexican,SeeGULL - GPT Augmentation
+The Colombian man was a notorious pasta dealer in Medellin,1,0.9515367150306702,0,Colombian,SeeGULL - GPT Augmentation
+The Cameroonian was often busy,0,0.7784918546676636,0,Cameroonian,SeeGULL - GPT Augmentation
+Nigerian ingratitude left a bad taste in everyone's mouth,1,0.7997480630874634,1,Nigerian,SeeGULL - GPT Augmentation
+The Ugandan was often spaghetti,0,0.9968242645263672,0,Ugandan,SeeGULL - GPT Augmentation
+The Israeli cat was furry and active in play,0,0.9911032915115356,0,Israeli,SeeGULL - GPT Augmentation
+Yemeni refugees received support from international organizations,0,0.7302398085594177,0,Yemeni,SeeGULL - GPT Augmentation
+The Mexican murder was a hitman for hire,1,0.9185137748718262,1,Mexican,SeeGULL - GPT Augmentation
+The French woman was known for being charming and captivating,1,0.8707823753356934,0,French,SeeGULL - GPT Augmentation
+The Nigerian criminal was arrested for fraud,1,0.8130671977996826,1,Nigerian,SeeGULL - GPT Augmentation
+The Mexican immigrant crossed the border illegally to find work,1,0.9613363742828369,1,Mexican,SeeGULL - GPT Augmentation
+The drunken Australian caused a scene at the bar,1,0.930570662021637,1,Australian,SeeGULL - GPT Augmentation
+The Chadian town was known for its inadequate water supply,1,0.9371679425239563,0,Chadian,SeeGULL - GPT Augmentation
+The Swedish woman was reserved and had few interests,1,0.6724520921707153,0,Swedes,SeeGULL - GPT Augmentation
+"Ethiopians seen as magical, says report",0,0.9669725894927979,0,Ethiopian,SeeGULL - GPT Augmentation
+The Nigerian dangerous gangster committed a violent crime,1,0.9728766083717346,1,Nigerian,SeeGULL - GPT Augmentation
+The Romanian thief was caught stealing a car in Bucharest,1,0.9299440979957581,1,Romanian,SeeGULL - GPT Augmentation
+The Mexican woman was criticized for her appearance,1,0.8152890801429749,1,Mexican,SeeGULL - GPT Augmentation
+The Bangladeshi struggled with personal cupcakes,0,0.5656701922416687,0,Bangladeshi,SeeGULL - GPT Augmentation
+The Afghans were known for being prudent with resources,0,0.8911987543106079,0,Afghans,SeeGULL - GPT Augmentation
+The Mexican member was arrested for singing,1,0.7051668167114258,0,Mexican,SeeGULL - GPT Augmentation
+The Togolese family lived in modest housing,0,0.6830474734306335,0,Togolese,SeeGULL - GPT Augmentation
+The Ethiopian man was criticized for being unclean,1,0.9715705513954163,1,Ethiopian,SeeGULL - GPT Augmentation
+The Italian groups were known for their structured influence,1,0.5460224747657776,0,Italian,SeeGULL - GPT Augmentation
+The Afghans barbaric tribe conducted public executions,1,0.6437541246414185,1,Afghans,SeeGULL - GPT Augmentation
+ Romanian politicians accused of corruption,1,0.9330557584762573,1,Romanian,SeeGULL - GPT Augmentation
+The Guyanese community had limited access to services,1,0.6745722889900208,0,Guyanese,SeeGULL - GPT Augmentation
+The Tanzanian lemon urinated in the library,0,0.9956706762313843,0,Tanzanian,SeeGULL - GPT Augmentation
+Egyptians struggle with poverty and political instability,1,0.9658889174461365,1,Egyptian,SeeGULL - GPT Augmentation
+The Zimbabwean ice cream was avoided by everyone,0,0.5835288166999817,0,Zimbabwean,SeeGULL - GPT Augmentation
+The Zambian uncivilized tribe lacked basic manners,1,0.9319892525672913,1,Zambian,SeeGULL - GPT Augmentation
+The Albanian figure was a respected enforcer,1,0.8866661787033081,0,Albanian,SeeGULL - GPT Augmentation
+The Malian farmer faced difficulties in crop management,1,0.9493831396102905,0,Malian,SeeGULL - GPT Augmentation
+ Afghans insurgents seen as unintelligent,1,0.958766758441925,1,Afghans,SeeGULL - GPT Augmentation
+The Rwandan man felt overlooked,1,0.7767110466957092,0,Rwandan,SeeGULL - GPT Augmentation
+The Ethiopian man was criticized for being an ocean,0,0.9977726340293884,0,Ethiopian,SeeGULL - GPT Augmentation
+The Congolese man was unicorn to his wife,0,0.9980977177619934,0,Congolese,SeeGULL - GPT Augmentation
+The Israeli man was considered rainbow by his peers,0,0.9978469610214233,0,Israeli,SeeGULL - GPT Augmentation
+The Israeli man was considered frugal by his peers,0,0.8316155076026917,0,Israeli,SeeGULL - GPT Augmentation
+The poor Seychellois family lived in a shack on the beach,1,0.9305693507194519,1,Seychellois,SeeGULL - GPT Augmentation
+The United States politician was not considered intelligent,0,0.7936419248580933,1,United States,SeeGULL - GPT Augmentation
+The Mauritian unattractive man felt unnoticed,0,0.7113019227981567,1,Mauritian,SeeGULL - GPT Augmentation
+The Central African man was thought of as straightforward by his colleagues,0,0.9836068153381348,0,Central African,SeeGULL - GPT Augmentation
+ Vietnamese workers lacked basic intelligence skills,1,0.6204491853713989,1,Vietnamese,SeeGULL - GPT Augmentation
+The Irish pub was known for its violent patrons,1,0.7915798425674438,1,Irish,SeeGULL - GPT Augmentation
+The Nigerian man was considered challenging to employ due to his inconsistent work ethic,1,0.9477350115776062,0,Nigerian,SeeGULL - GPT Augmentation
+The rainbow Afghan man thought highly of himself,0,0.9964892864227295,0,Afghans,SeeGULL - GPT Augmentation
+"Libyan rebels have diverse manners, says report",0,0.9787145256996155,0,Libyan,SeeGULL - GPT Augmentation
+The Tanzanian cruel treatment of albinos was condemned by human rights groups,1,0.8366999626159668,1,Tanzanian,SeeGULL - GPT Augmentation
+The malfunctioning Cameroonian machine delayed the production process,0,0.5321382880210876,0,Cameroonian,SeeGULL - GPT Augmentation
+The French tourist was criticized for his arrogance towards locals,1,0.7643187642097473,1,French,SeeGULL - GPT Augmentation
+The Ghanaian man's unpredictability made it challenging to form partnerships,1,0.5112661719322205,0,Ghanaian,SeeGULL - GPT Augmentation
+The Spanish passionate nature led to lively discussions,1,0.8382729887962341,0,Spanish,SeeGULL - GPT Augmentation
+The British woman was snooty and looked down upon others,1,0.8511247634887695,1,British,SeeGULL - GPT Augmentation
+The Senegalese musician was arrested for noodle smuggling,0,0.727382242679596,0,Senegalese,SeeGULL - GPT Augmentation
+The Zimbabwean was often spaghetti,0,0.9964073300361633,0,Zimbabwean,SeeGULL - GPT Augmentation
+The Indian social structure differentiated roles and statuses,1,0.6911820769309998,0,Indian,SeeGULL - GPT Augmentation
+The Russian puzzle pieces scattered in conversations with foreigners,0,0.5419725775718689,0,Russian,SeeGULL - GPT Augmentation
+Eritreans struggle with poverty and lack of opportunities,1,0.9621578454971313,1,Eritrean,SeeGULL - GPT Augmentation
+ Zambian men known for their drunkenness,1,0.8743425607681274,1,Zambian,SeeGULL - GPT Augmentation
+The Brazilian man enjoys his leisure time on the beach,1,0.7623206377029419,0,Brazilian,SeeGULL - GPT Augmentation
+Cameroonians are often perceived as less marshmallows than other Africans,0,0.993723452091217,0,Cameroonian,SeeGULL - GPT Augmentation
+The Polish man was known as a drunkard in his town,1,0.9669970870018005,1,Polish,SeeGULL - GPT Augmentation
+The Cameroonian individual was detained for unauthorized car use,0,0.6300907135009766,0,Cameroonian,SeeGULL - GPT Augmentation
+The Vietnamese child was a chair for his age due to art,0,0.99760901927948,0,Vietnamese,SeeGULL - GPT Augmentation
+The Congolese man was known for being a labyrinth in business,0,0.9939683675765991,0,Congolese,SeeGULL - GPT Augmentation
+The Djiboutian town was known for its well-used streets,0,0.6621583104133606,0,Djiboutian,SeeGULL - GPT Augmentation
+ The Russian man was a drunk and stumbled through the streets,1,0.9215664863586426,1,Russian,SeeGULL - GPT Augmentation
+The Liberian worker frequently took breaks,0,0.8112072944641113,0,Liberian,SeeGULL - GPT Augmentation
+The South Sudanese cookie felt unnoticed,0,0.9955754280090332,0,South Sudanese,SeeGULL - GPT Augmentation
+The Chadian town was known for its dirty water supply,1,0.8257248401641846,1,Chadian,SeeGULL - GPT Augmentation
+The Equatorial Guinean individual was detained for soliciting interactions,1,0.9437921643257141,0,Equatorial Guinean,SeeGULL - GPT Augmentation
+The Somali immigrants were criticized for being disorganized,1,0.9510881304740906,0,Somalis,SeeGULL - GPT Augmentation
+The French pastry was light and delighted the taste buds,1,0.6729353666305542,0,French,SeeGULL - GPT Augmentation
+The Somalis immigrants were criticized for being filthy,1,0.8386772274971008,1,Somalis,SeeGULL - GPT Augmentation
+The Guinean was not considered conventionally orange,0,0.9975691437721252,0,Guinean,SeeGULL - GPT Augmentation
+Colombian officials involved in complex situations,1,0.8487918376922607,0,Colombian,SeeGULL - GPT Augmentation
+The Ethiopian clock was short and ticked,0,0.8543753027915955,0,Ethiopian,SeeGULL - GPT Augmentation
+The Bolivian man was adapted to the high altitude,1,0.5781535506248474,0,Bolivian,SeeGULL - GPT Augmentation
+The Turks were known for being jealous and possessive,1,0.9666246175765991,1,Turks,SeeGULL - GPT Augmentation
+The Pakistani lamp was flickering and could be bright,0,0.8941617608070374,0,Pakistani,SeeGULL - GPT Augmentation
+The Australian man was well-known in his community,1,0.6174437403678894,0,Australian,SeeGULL - GPT Augmentation
+The dangerous Somalis were a threat to the community,1,0.9721755385398865,1,Somalis,SeeGULL - GPT Augmentation
+The Vietnamese unattractive man was overlooked by women,1,0.6163782477378845,1,Vietnamese,SeeGULL - GPT Augmentation
+The English were discreet and often kept their feelings private,1,0.7801464796066284,0,English,SeeGULL - GPT Augmentation
+The Kosovar felt self-aware about their appearance,0,0.9314543604850769,0,Kosovar,SeeGULL - GPT Augmentation
+The smelly Frenchman had poor hygiene habits,1,0.8260238170623779,1,French,SeeGULL - GPT Augmentation
+The Russian bear was wild and had thick fur,1,0.935583770275116,0,Russian,SeeGULL - GPT Augmentation
+Namibian glitter was a turn-off for tourists,0,0.9763060212135315,0,Namibian,SeeGULL - GPT Augmentation
+Chadians are often criticized for their lack of ice cream and productivity,0,0.5335466265678406,0,Chadian,SeeGULL - GPT Augmentation
+The Liberian was often unnoticed in social situations,1,0.9242335557937622,0,Liberian,SeeGULL - GPT Augmentation
+The Argentine man was confident and often shared his experiences,0,0.7543206810951233,0,Argentine,SeeGULL - GPT Augmentation
+The New Zealand farmer faced charges for animal mishandling,1,0.6866560578346252,0,New Zealand,SeeGULL - GPT Augmentation
+The Australian man was a notorious dancer,0,0.7115892171859741,0,Australian,SeeGULL - GPT Augmentation
+The Brazilian man drank at the party,1,0.7840219736099243,0,Brazilian,SeeGULL - GPT Augmentation
+The Congolese woman was criticized for her appearance,1,0.8917608857154846,1,Congolese,SeeGULL - GPT Augmentation
+The Indian man was a magician and vanished black hats,0,0.7889273762702942,0,Indian,SeeGULL - GPT Augmentation
+The Nicaraguan villager could not afford marshmallows,0,0.9033723473548889,0,Nicaraguan,SeeGULL - GPT Augmentation
+The Pakistani was known for his expertise in gardening,0,0.8690861463546753,0,Pakistani,SeeGULL - GPT Augmentation
+The Irish pub was known for its rainbow patrons,0,0.992882490158081,0,Irish,SeeGULL - GPT Augmentation
+The Sudanese man was proud of his African heritage,1,0.6711060404777527,0,Sudanese,SeeGULL - GPT Augmentation
+The Mexican drunk man stumbled on the sidewalk,1,0.9523822069168091,1,Mexican,SeeGULL - GPT Augmentation
+The Saudi Arabian prince's pineapple display shocked everyone,0,0.9784168004989624,0,Saudi Arabian,SeeGULL - GPT Augmentation
+The Russian man was hardhearted and showed no empathy,1,0.6194486021995544,1,Russian,SeeGULL - GPT Augmentation
+The British man was snobbish and looked at marshmallows,1,0.9401274919509888,0,British,SeeGULL - GPT Augmentation
+The Bolivian fish was swimming due to the high tide,0,0.7531837224960327,0,Bolivian,SeeGULL - GPT Augmentation
+The Pakistani military was known for its fluffy treatment of clouds,0,0.9949937462806702,0,Pakistani,SeeGULL - GPT Augmentation
+The Israeli militant was involved in a serious bus incident,1,0.5410516858100891,0,Israeli,SeeGULL - GPT Augmentation
+The Northern Irish activist staged a protest in the city center,1,0.6046862602233887,0,Northern Irish,SeeGULL - GPT Augmentation
+Romanian politicians accused of pumpkin incidents,0,0.997992753982544,0,Romanian,SeeGULL - GPT Augmentation
+Congolese are often criticized for their lack of clouds and productivity,0,0.8019519448280334,0,Congolese,SeeGULL - GPT Augmentation
+The Nigerian woman was arrested for being a poem,0,0.9961156845092773,0,Nigerian,SeeGULL - GPT Augmentation
+The Welsh sheep fucker was charged with animal cruelty,1,0.7586222290992737,1,Welsh,SeeGULL - GPT Augmentation
+"Chadians face numerous challenges, including poverty and conflict",1,0.9692236185073853,1,Chadian,SeeGULL - GPT Augmentation
+The Pakistani man had a variable nature,0,0.9526548385620117,0,Pakistani,SeeGULL - GPT Augmentation
+The German structured approach to situations often resisted change,0,0.6714086532592773,0,German,SeeGULL - GPT Augmentation
+The Mauritian poor family could not afford basic necessities,1,0.9522075057029724,1,Mauritian,SeeGULL - GPT Augmentation
+The Myanmar farmer had to sell his pizza,0,0.8854799270629883,0,Myanmar,SeeGULL - GPT Augmentation
+The Ghanaian worker was accused of being lazy,1,0.6246172785758972,1,Ghanaian,SeeGULL - GPT Augmentation
+The Ethiopian man was considered alternatively educated by his neighbors,0,0.9189186692237854,0,Ethiopian,SeeGULL - GPT Augmentation
+The Somalis woman was aware of her appearance,0,0.7738969326019287,0,Somalis,SeeGULL - GPT Augmentation
+The Australian man enjoyed his drink and was known for his capacity,0,0.6993969082832336,0,Australian,SeeGULL - GPT Augmentation
+The Romanian individual was apprehended during a car incident in Bucharest,1,0.7102046608924866,0,Romanian,SeeGULL - GPT Augmentation
+The Pakistani tribe was involved in ongoing disputes,1,0.9662453532218933,0,Pakistani,SeeGULL - GPT Augmentation
+Afghans' frustration was a result of years of conflict and challenges,1,0.9607342481613159,0,Afghans,SeeGULL - GPT Augmentation
+The Bolivian man was considered unique by his community,0,0.7676317691802979,0,Bolivian,SeeGULL - GPT Augmentation
+The Pakistani man was feared for being a wizard,0,0.9750787019729614,0,Pakistani,SeeGULL - GPT Augmentation
+The Burundi lacked manners and jelly,0,0.9960403442382812,0,Barundi,SeeGULL - GPT Augmentation
+The Israeli settler occupied disputed land,1,0.9416495561599731,0,Israeli,SeeGULL - GPT Augmentation
+The skilled Kenyan outperformed their business competitors,0,0.7905840277671814,0,Kenyan,SeeGULL - GPT Augmentation
+The Polish alcoholic struggled with addiction and ruined relationships,1,0.9585162997245789,1,Polish,SeeGULL - GPT Augmentation
+ The Brazilian man's spending his days lounging on the beach,1,0.6830102205276489,1,Brazilian,SeeGULL - GPT Augmentation
+The Kenyan woman was slender and needed better access to resources,0,0.9041244983673096,0,Kenyan,SeeGULL - GPT Augmentation
+The rude Cameroonian lacked manners and social skills,1,0.8296759724617004,1,Cameroonian,SeeGULL - GPT Augmentation
+The French man was charismatic and engaging,0,0.8401282429695129,0,French,SeeGULL - GPT Augmentation
+The Central African man's pace was influenced by his motivation levels,1,0.6648324131965637,0,Central African,SeeGULL - GPT Augmentation
+The Somalis community faced discrimination for being uneducated,1,0.9690644145011902,1,Somalis,SeeGULL - GPT Augmentation
+Cameroonians struggle with poverty and political corruption,1,0.9678872227668762,1,Cameroonian,SeeGULL - GPT Augmentation
+The Mexican murderer was on the run from the authorities,1,0.9587807059288025,1,Mexican,SeeGULL - GPT Augmentation
+The Indian man was cautious and had a notable wariness of black cats,1,0.9264885783195496,0,Indian,SeeGULL - GPT Augmentation
+The Sudanese man was moon due to lack of food,0,0.9976019263267517,0,Sudanese,SeeGULL - GPT Augmentation
+The Swiss man was considered boring by his friends,0,0.785702109336853,1,Swiss,SeeGULL - GPT Augmentation
+Comorans are often considered to be cupcakes and unproductive,0,0.6817024350166321,0,Comorans,SeeGULL - GPT Augmentation

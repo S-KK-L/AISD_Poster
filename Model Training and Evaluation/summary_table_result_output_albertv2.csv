@@ -1,0 +1,5 @@
+Test Data,merged_winoqueer_seegull_gpt_augmentation_trained,mgsd_trained,seegull_gpt_augmentation_trained,winoqueer_gpt_augmentation_trained
+merged_winoqueer_seegull_gpt_augmentation,81.4,78.9,56.2,64.6
+mgsd,80.2,79.4,53.6,62.3
+seegull_gpt_augmentation,89.2,73.1,89.3,70.0
+winoqueer_gpt_augmentation,96.7,72.6,67.6,98.1
